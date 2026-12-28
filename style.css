@@ -1,0 +1,52 @@
+body{
+    background-image: url(materials/bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: black;
+    text-align: center;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.pagination{
+    font-size: 50px;
+    text-align: center;
+}
+.pagination a{
+    font-style: italic;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: inline-block;
+}
+.pagination a.active{
+    background-color: #adaaaaec;
+    font-weight:bold;
+    border-radius: 50px;
+}
+.pagination a:hover:not(:active){
+    background-color: #dcdcdcc2;
+    border-radius: 50px;
+}
+h1{
+    color: rgba(255, 255, 255, 0.515);
+    text-shadow: 10px 10px 8px rgb(195, 96, 96), -10px -10px 8px rgb(110, 196, 202);
+    font-size: 7em; 
+    padding: 70px;  
+}
+h2{
+    color: antiquewhite;
+    font-size: 4em;
+    border: 5px outset;
+    padding: 40px; 
+}
+p{
+   color: rgb(235, 249, 172);
+    font-size: 40px; 
+}
+li{
+   color: rgb(241, 216, 184);
+    text-align:left;
+    font-size: 35px;
+}
