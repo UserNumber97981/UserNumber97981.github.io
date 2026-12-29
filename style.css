@@ -4,7 +4,6 @@ body{
     background-position: center;
     background-attachment: fixed;
     background-size: cover;
-    background-color: black;
     text-align: center;
     margin-left: 80px;
     margin-right: 80px;
@@ -12,6 +11,9 @@ body{
 .pagination{
     font-size: 50px;
     text-align: center;
+    border: 1px inset wheat; width:fit-content;
+    border-radius: 100px;
+    margin: auto;
 }
 .pagination a{
     font-style: italic;
@@ -19,11 +21,12 @@ body{
     text-decoration: none;
     padding: 15px 25px;
     display: inline-block;
+    border-radius:100px ;
 }
 .pagination a.active{
     background-color: #adaaaaec;
     font-weight:bold;
-    border-radius: 50px;
+    border-radius: 100px;
 }
 .pagination a:hover:not(:active){
     background-color: #dcdcdcc2;
@@ -38,7 +41,7 @@ h1{
 h2{
     color: antiquewhite;
     font-size: 4em;
-    border: 5px outset;
+    border:5px dotted;
     padding: 40px; 
 }
 p{
